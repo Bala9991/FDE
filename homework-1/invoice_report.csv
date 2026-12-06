@@ -11,3 +11,4 @@ INV-106,ABC Ltd,120000,Yes,Standard,REVIEW NEEDED
 INV-101,ABC Ltd,85000,N/A,N/A,REJECTED - Duplicate ID
 INV-107,,50000,N/A,N/A,REJECTED - Missing field
 INV-108,Beta Co,-500,N/A,N/A,REJECTED - Invalid amount
+
