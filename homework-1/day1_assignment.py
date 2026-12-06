@@ -1,4 +1,4 @@
-# Business Rules :
+# Business Rules:
 # 1. If vendor name and amount are duplicated but the id is different, the invoice needs a review.
 # 2. If the amount is more than 100000, GST is applicable.
 # 3. If a vendor has at least three invoices of 100000 or more, the vendor is premium
